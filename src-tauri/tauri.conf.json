@@ -47,7 +47,8 @@
                     "updater":  {
                                     "pubkey":  "",
                                     "endpoints":  [
-                                                      "https://github.com/OpenWorld-lab/Open-Office/releases/latest/download/latest.json"
+                                                      "https://github.com/OpenWorld-lab/Open-Office/releases/latest/download/latest.json",
+                                                      "https://github.com/DaviSantosdonato/Open-Office/releases/latest/download/latest.json"
                                                   ],
                                     "windows":  {
                                                     "installMode":  "passive"
