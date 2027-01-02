@@ -1,5 +1,11 @@
 # Registro de decisões
 
+## Atualização por mais de um lugar (próxima versão)
+
+- O app procura versões novas no GitHub e no GitLab do projeto e no GitHub `DaviSantosdonato`. Antes, só no GitHub do projeto: com ele fora do ar, ninguém recebia nada.
+- Decisão: perguntar a todos e ficar com a maior versão. O plugin sozinho para no primeiro que responde, mesmo que ele esteja atrasado.
+- Decisão: a assinatura passa a levar o número da versão (`requireSignedVersion`), para um arquivo antigo não passar por novo.
+- Sem internet, a conferência não conta mais: antes, o app só tentava de novo 6 horas depois.
 
 ## Revisão no padrão Open Build (v0.12.2)
 

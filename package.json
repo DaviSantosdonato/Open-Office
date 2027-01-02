@@ -8,6 +8,7 @@
     "build": "tsc --noEmit && vite build",
     "test": "vitest run",
     "e2e": "node e2e/app.e2e.mjs",
+    "e2e:atualizacao": "node e2e/atualizacao.e2e.mjs",
     "tauri": "tauri"
   },
   "dependencies": {

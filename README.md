@@ -41,7 +41,9 @@ Baixe o instalador do seu sistema na [última versão](https://gitlab.com/openwo
 - **Linux:** `.AppImage`, `.deb` ou `.rpm`.
 - **Mac:** em breve.
 
-A atualização automática da 0.12.2 procura só no GitHub do projeto, que está fora do ar por enquanto. A próxima versão vai procurar também em [outra conta do GitHub](https://github.com/DaviSantosdonato/Open-Office). Até lá, baixe as versões novas por aqui.
+> **Tem a versão 0.12.2 ou anterior?** Quando sair a próxima, baixe uma vez por aqui. Essas versões só procuram atualizações no GitHub do projeto, que está fora do ar por enquanto.
+
+Da próxima versão em diante, o Open Office procura no GitLab, no GitHub do projeto e em [outra conta do GitHub](https://github.com/DaviSantosdonato/Open-Office), e fica com a mais nova que achar. Ele baixa em segundo plano, confere a assinatura do projeto e instala quando você fecha o programa.
 
 ## Documentação
 

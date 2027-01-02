@@ -40,7 +40,11 @@ Para sincronizar entre computadores, pode colocar essa pasta numa pasta sincroni
 
 ## Atualização
 
-O app confere se há versão nova ao abrir, no máximo uma vez a cada 6 horas. Se houver, baixa em segundo plano e avisa no launcher; a versão nova entra quando você fecha o Open Office. As atualizações são assinadas: o app só instala o que foi assinado com a chave do projeto.
+O app confere se há versão nova ao abrir, no máximo uma vez a cada 6 horas. Se houver, baixa em segundo plano e avisa no launcher; a versão nova entra quando você fecha o Open Office. As atualizações são assinadas: o app só instala o que foi assinado com a chave do projeto, para aquela versão.
+
+Ele pergunta em três lugares e fica com a versão mais nova: o GitHub e o GitLab do projeto e o GitHub `DaviSantosdonato`. Se um estiver fora do ar ou o download falhar, valem os outros. Sem internet, ele tenta de novo na próxima vez que abrir. Até a 0.12.2, o app só procurava no GitHub do projeto.
+
+Em redes fechadas, libere `github.com`, `gitlab.com` e os endereços de download para onde eles levam.
 
 ## Bandeja
 

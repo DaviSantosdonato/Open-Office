@@ -46,8 +46,10 @@
     "plugins":  {
                     "updater":  {
                                     "pubkey":  "",
+                                    "requireSignedVersion":  true,
                                     "endpoints":  [
                                                       "https://github.com/OpenWorld-lab/Open-Office/releases/latest/download/latest.json",
+                                                      "https://gitlab.com/openworld-lab-group/Open-Office/-/releases/permalink/latest/downloads/latest.json",
                                                       "https://github.com/DaviSantosdonato/Open-Office/releases/latest/download/latest.json"
                                                   ],
                                     "windows":  {

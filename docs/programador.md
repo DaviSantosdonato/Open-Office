@@ -76,3 +76,17 @@ As atualizações automáticas só ligam com uma chave de assinatura:
 3. A privada vai no segredo `TAURI_SIGNING_PRIVATE_KEY` do repositório (e a senha, se tiver, em `TAURI_SIGNING_PRIVATE_KEY_PASSWORD`).
 
 Sem a chave, as versões saem normalmente, só sem atualização automática.
+
+### O `latest.json`
+
+É o arquivo que o app lê para saber se há versão nova. No GitHub, o workflow faz. Para publicar em outro lugar, como o GitLab, junte em uma pasta os instaladores e os `.sig` de cada um e rode:
+
+```sh
+node scripts/latest.mjs PASTA 0.13.0 https://gitlab.com/openworld-lab-group/Open-Office/-/releases/v0.13.0/downloads
+```
+
+Ele confere a versão dentro de cada assinatura. Publique o `latest.json` e os `.sig` junto com os instaladores: **uma versão sem ele não chega a quem já tem o app.**
+
+### Testar a atualização
+
+No Windows, `npm run e2e:atualizacao` compila o app com uma chave de teste e o liga a três servidores de mentira. O "instalador" do teste só anota que foi chamado, então o Open Office instalado não muda. Para repetir sem compilar: `npm run e2e:atualizacao -- --sem-compilar`.
