@@ -8,7 +8,7 @@
 
 O escritório inteiro num programa leve, grátis e de código aberto: notas, tarefas, agenda, textos, planilhas, apresentações, e-mail e conversas. Sem conta nossa e sem coletar nada: seus arquivos ficam no seu computador, com backup todo dia. Só o Open Mail e o Open Teams usam a internet, para falar com a sua conta.
 
-[![Baixar para Windows](https://img.shields.io/badge/Baixar_para_Windows-v0.12.2-2563eb?style=for-the-badge)](https://gitlab.com/openworld-lab-group/Open-Office/-/releases/v0.12.2/downloads/Open.Office_0.12.2_x64-setup.exe) [![Outras versões](https://img.shields.io/badge/Linux_e_outras_vers%C3%B5es-444?style=for-the-badge)](https://gitlab.com/openworld-lab-group/Open-Office/-/releases)
+[![Baixar para Windows](https://img.shields.io/badge/Baixar_para_Windows-v0.12.3-2563eb?style=for-the-badge)](https://gitlab.com/openworld-lab-group/Open-Office/-/releases/v0.12.3/downloads/Open.Office_0.12.3_x64-setup.exe) [![Outras versões](https://img.shields.io/badge/Linux_e_outras_vers%C3%B5es-444?style=for-the-badge)](https://gitlab.com/openworld-lab-group/Open-Office/-/releases)
 
 ![Launcher do Open Office com os 8 apps](docs/imagens/launcher.png)
 
@@ -37,13 +37,13 @@ O escritório inteiro num programa leve, grátis e de código aberto: notas, tar
 
 Baixe o instalador do seu sistema na [última versão](https://gitlab.com/openworld-lab-group/Open-Office/-/releases) ou pela [página do Open Office](https://open-world-lab.vercel.app/open-office.html):
 
-- **Windows 10 e 11:** [baixar o instalador](https://gitlab.com/openworld-lab-group/Open-Office/-/releases/v0.12.2/downloads/Open.Office_0.12.2_x64-setup.exe) (`Open.Office_0.12.2_x64-setup.exe`, 15 MB) ou o `.msi` na página da versão. Na primeira vez o Windows pode avisar "editor desconhecido": clique em **Mais informações** e **Executar assim mesmo**.
+- **Windows 10 e 11:** [baixar o instalador](https://gitlab.com/openworld-lab-group/Open-Office/-/releases/v0.12.3/downloads/Open.Office_0.12.3_x64-setup.exe) (`Open.Office_0.12.3_x64-setup.exe`, 15 MB) ou o `.msi` na página da versão. Na primeira vez o Windows pode avisar "editor desconhecido": clique em **Mais informações** e **Executar assim mesmo**.
 - **Linux:** `.AppImage`, `.deb` ou `.rpm`.
 - **Mac:** em breve.
 
-> **Tem a versão 0.12.2 ou anterior?** Quando sair a próxima, baixe uma vez por aqui. Essas versões só procuram atualizações no GitHub do projeto, que está fora do ar por enquanto.
+> **Tem a versão 0.12.2 ou anterior?** Baixe esta uma vez por aqui. As antigas só procuram atualizações no GitHub do projeto, que está fora do ar por enquanto.
 
-Da próxima versão em diante, o Open Office procura no GitLab, no GitHub do projeto e em [outra conta do GitHub](https://github.com/DaviSantosdonato/Open-Office), e fica com a mais nova que achar. Ele baixa em segundo plano, confere a assinatura do projeto e instala quando você fecha o programa.
+O Open Office procura no GitLab, no GitHub do projeto e em [outra conta do GitHub](https://github.com/DaviSantosdonato/Open-Office), e fica com a mais nova que achar. Ele baixa em segundo plano, confere a assinatura do projeto e instala quando você fecha o programa.
 
 ## Documentação
 

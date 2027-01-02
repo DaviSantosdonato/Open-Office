@@ -1,6 +1,6 @@
 # Registro de decisões
 
-## Atualização por mais de um lugar (próxima versão)
+## Atualização por mais de um lugar (v0.12.3)
 
 - O app procura versões novas no GitHub e no GitLab do projeto e no GitHub `DaviSantosdonato`. Antes, só no GitHub do projeto: com ele fora do ar, ninguém recebia nada.
 - Decisão: perguntar a todos e ficar com a maior versão. O plugin sozinho para no primeiro que responde, mesmo que ele esteja atrasado.
